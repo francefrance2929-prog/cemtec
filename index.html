@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cemtec Dépannage - Services de réparation professionnels</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <i class="fas fa-tools"></i> Cemtec
+            </a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#accueil" class="nav__link active">Accueil</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Services</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#tarifs" class="nav__link">Tarifs</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#apropos" class="nav__link">À propos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Section Accueil / Hero -->
+        <section class="hero section" id="accueil">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Dépannage Rapide <br>
+                        <span class="highlight">24h/24 - 7j/7</span>
+                    </h1>
+                    <p class="hero__description">
+                        Cemtec, votre partenaire de confiance pour tous vos travaux de dépannage.
+                        Électricité, plomberie, serrurerie, chauffage - nous intervenons rapidement
+                        pour résoudre vos urgences.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#contact" class="btn btn--primary">
+                            <i class="fas fa-phone"></i> Appeler maintenant
+                        </a>
+                        <a href="#services" class="btn btn--secondary">
+                            Nos services
+                        </a>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="stat">
+                            <span class="stat__number">15+</span>
+                            <span class="stat__text">Années d'expérience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">5000+</span>
+                            <span class="stat__text">Clients satisfaits</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">30min</span>
+                            <span class="stat__text">Temps d'intervention</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__img-wrapper">
+                        <i class="fas fa-wrench hero__icon"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Services -->
+        <section class="services section" id="services">
+            <div class="container">
+                <h2 class="section__title">Nos Services</h2>
+                <p class="section__subtitle">Des solutions professionnelles pour tous vos besoins</p>
+
+                <div class="services__grid">
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="service__title">Électricité</h3>
+                        <p class="service__description">
+                            Dépannage électrique urgent, installation, mise aux normes,
+                            tableau électrique, prises et interrupteurs.
+                        </p>
+                        <ul class="service__list">
+                            <li><i class="fas fa-check"></i> Panne de courant</li>
+                            <li><i class="fas fa-check"></i> Court-circuit</li>
+                            <li><i class="fas fa-check"></i> Installation électrique</li>
+                        </ul>
+                    </div>
+
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-faucet"></i>
+                        </div>
+                        <h3 class="service__title">Plomberie</h3>
+                        <p class="service__description">
+                            Réparation de fuites, débouchage, installation sanitaire,
+                            chauffe-eau et robinetterie.
+                        </p>
+                        <ul class="service__list">
+                            <li><i class="fas fa-check"></i> Fuite d'eau</li>
+                            <li><i class="fas fa-check"></i> Canalisation bouchée</li>
+                            <li><i class="fas fa-check"></i> Chauffe-eau</li>
+                        </ul>
+                    </div>
+
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3 class="service__title">Serrurerie</h3>
+                        <p class="service__description">
+                            Ouverture de porte, changement de serrure, blindage,
+                            installation de systèmes de sécurité.
+                        </p>
+                        <ul class="service__list">
+                            <li><i class="fas fa-check"></i> Porte claquée</li>
+                            <li><i class="fas fa-check"></i> Serrure cassée</li>
+                            <li><i class="fas fa-check"></i> Blindage de porte</li>
+                        </ul>
+                    </div>
+
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3 class="service__title">Chauffage</h3>
+                        <p class="service__description">
+                            Dépannage chaudière, entretien annuel, installation
+                            et remplacement de systèmes de chauffage.
+                        </p>
+                        <ul class="service__list">
+                            <li><i class="fas fa-check"></i> Panne chaudière</li>
+                            <li><i class="fas fa-check"></i> Entretien annuel</li>
+                            <li><i class="fas fa-check"></i> Radiateurs</li>
+                        </ul>
+                    </div>
+
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h3 class="service__title">Climatisation</h3>
+                        <p class="service__description">
+                            Installation, entretien et réparation de climatiseurs
+                            et systèmes de ventilation.
+                        </p>
+                        <ul class="service__list">
+                            <li><i class="fas fa-check"></i> Installation clim</li>
+                            <li><i class="fas fa-check"></i> Recharge gaz</li>
+                            <li><i class="fas fa-check"></i> Entretien</li>
+                        </ul>
+                    </div>
+
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <i class="fas fa-tv"></i>
+                        </div>
+                        <h3 class="service__title">Électroménager</h3>
+                        <p class="service__description">
+                            Réparation de tous vos appareils électroménagers :
+                            lave-linge, réfrigérateur, four, etc.
+                        </p>
+                        <ul class="service__list">
+                            <li><i class="fas fa-check"></i> Lave-linge</li>
+                            <li><i class="fas fa-check"></i> Réfrigérateur</li>
+                            <li><i class="fas fa-check"></i> Four / Micro-ondes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Tarifs -->
+        <section class="pricing section" id="tarifs">
+            <div class="container">
+                <h2 class="section__title">Nos Tarifs</h2>
+                <p class="section__subtitle">Des prix transparents et compétitifs</p>
+
+                <div class="pricing__grid">
+                    <div class="pricing__card">
+                        <div class="pricing__header">
+                            <h3 class="pricing__title">Intervention Simple</h3>
+                            <div class="pricing__price">
+                                <span class="price__amount">49</span>
+                                <span class="price__currency">€</span>
+                            </div>
+                            <p class="pricing__period">Déplacement inclus</p>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> Diagnostic gratuit</li>
+                            <li><i class="fas fa-check"></i> Intervention sous 1h</li>
+                            <li><i class="fas fa-check"></i> Devis avant travaux</li>
+                            <li><i class="fas fa-check"></i> Garantie 6 mois</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary btn--full">Demander un devis</a>
+                    </div>
+
+                    <div class="pricing__card pricing__card--featured">
+                        <div class="pricing__badge">Populaire</div>
+                        <div class="pricing__header">
+                            <h3 class="pricing__title">Intervention Urgente</h3>
+                            <div class="pricing__price">
+                                <span class="price__amount">79</span>
+                                <span class="price__currency">€</span>
+                            </div>
+                            <p class="pricing__period">24h/24 - 7j/7</p>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> Intervention en 30 min</li>
+                            <li><i class="fas fa-check"></i> Disponible nuit et weekend</li>
+                            <li><i class="fas fa-check"></i> Technicien certifié</li>
+                            <li><i class="fas fa-check"></i> Garantie 1 an</li>
+                            <li><i class="fas fa-check"></i> Paiement en 3x sans frais</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary btn--full">Appeler maintenant</a>
+                    </div>
+
+                    <div class="pricing__card">
+                        <div class="pricing__header">
+                            <h3 class="pricing__title">Contrat Maintenance</h3>
+                            <div class="pricing__price">
+                                <span class="price__amount">29</span>
+                                <span class="price__currency">€</span>
+                            </div>
+                            <p class="pricing__period">par mois</p>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> Interventions illimitées</li>
+                            <li><i class="fas fa-check"></i> Priorité d'intervention</li>
+                            <li><i class="fas fa-check"></i> Entretien annuel inclus</li>
+                            <li><i class="fas fa-check"></i> -20% sur les pièces</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary btn--full">Souscrire</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section class="about section" id="apropos">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__info">
+                        <h2 class="section__title section__title--left">À propos de Cemtec</h2>
+                        <p class="about__description">
+                            Depuis plus de 15 ans, <strong>Cemtec Dépannage</strong> accompagne les particuliers
+                            et les professionnels dans tous leurs travaux de réparation et d'installation.
+                        </p>
+                        <p class="about__description">
+                            Notre équipe de techniciens qualifiés intervient rapidement sur toute la région
+                            pour vous offrir des solutions durables et adaptées à vos besoins.
+                        </p>
+
+                        <div class="about__features">
+                            <div class="about__feature">
+                                <i class="fas fa-certificate"></i>
+                                <div>
+                                    <h4>Techniciens certifiés</h4>
+                                    <p>Tous nos techniciens sont formés et certifiés</p>
+                                </div>
+                            </div>
+                            <div class="about__feature">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Disponibilité 24h/24</h4>
+                                    <p>Service d'urgence jour et nuit</p>
+                                </div>
+                            </div>
+                            <div class="about__feature">
+                                <i class="fas fa-shield-alt"></i>
+                                <div>
+                                    <h4>Garantie satisfaction</h4>
+                                    <p>Travaux garantis jusqu'à 2 ans</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__image">
+                        <div class="about__img-wrapper">
+                            <i class="fas fa-users about__icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title">Contactez-nous</h2>
+                <p class="section__subtitle">Demandez un devis gratuit ou une intervention rapide</p>
+
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i class="fas fa-phone"></i>
+                            <h3>Téléphone</h3>
+                            <p>01 23 45 67 89</p>
+                            <span>Disponible 24h/24</span>
+                        </div>
+                        <div class="contact__card">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Email</h3>
+                            <p>contact@cemtec.fr</p>
+                            <span>Réponse sous 24h</span>
+                        </div>
+                        <div class="contact__card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Adresse</h3>
+                            <p>123 Rue du Dépannage</p>
+                            <span>75001 Paris</span>
+                        </div>
+                        <div class="contact__card">
+                            <i class="fas fa-clock"></i>
+                            <h3>Horaires</h3>
+                            <p>Lun - Dim: 24h/24</p>
+                            <span>Service d'urgence permanent</span>
+                        </div>
+                    </div>
+
+                    <form class="contact__form" id="contact-form">
+                        <h3>Demande d'intervention</h3>
+                        <div class="form__group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom">
+                        </div>
+                        <div class="form__row">
+                            <div class="form__group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                            </div>
+                            <div class="form__group">
+                                <label for="phone">Téléphone *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="06 00 00 00 00">
+                            </div>
+                        </div>
+                        <div class="form__group">
+                            <label for="service">Type de service *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Sélectionnez un service</option>
+                                <option value="electricite">Électricité</option>
+                                <option value="plomberie">Plomberie</option>
+                                <option value="serrurerie">Serrurerie</option>
+                                <option value="chauffage">Chauffage</option>
+                                <option value="climatisation">Climatisation</option>
+                                <option value="electromenager">Électroménager</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label for="urgency">Niveau d'urgence</label>
+                            <select id="urgency" name="urgency">
+                                <option value="normal">Normal (sous 48h)</option>
+                                <option value="urgent">Urgent (sous 24h)</option>
+                                <option value="tres-urgent">Très urgent (sous 2h)</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label for="message">Description du problème *</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Décrivez votre problème..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full">
+                            <i class="fas fa-paper-plane"></i> Envoyer la demande
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <i class="fas fa-tools"></i> Cemtec
+                    </a>
+                    <p>Votre partenaire dépannage de confiance depuis 2009. Intervention rapide et professionnelle sur toute la région.</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Électricité</a></li>
+                        <li><a href="#services">Plomberie</a></li>
+                        <li><a href="#services">Serrurerie</a></li>
+                        <li><a href="#services">Chauffage</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="#tarifs">Nos tarifs</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> 01 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@cemtec.fr</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Rue du Dépannage, Paris</p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2024 Cemtec Dépannage. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton Urgence flottant -->
+    <a href="tel:0123456789" class="emergency-btn">
+        <i class="fas fa-phone"></i>
+        <span>Urgence</span>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
